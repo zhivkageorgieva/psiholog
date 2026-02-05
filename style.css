@@ -70,7 +70,6 @@ body {
   }
   .intro {
     background: rgba(255, 240, 220, 0.4);
-    height: 60vh;
     min-height: 420px;
     display: flex;
     justify-content: space-between;
@@ -102,29 +101,32 @@ body {
     font-size: 1.5rem;
   }
   .quote {
-    color: rgb(255, 248, 238);
+    font-family: 'Noto Sans', sans-serif;
+    color:rgb(255, 248, 238);
     padding: 10px 100px 10px 20px;
     border-radius: 20px;
     background: linear-gradient(to right, #91b778 80%, transparent);
+    font-style: italic;
   }
 .contactsIntro {
   background:linear-gradient(to right, rgba(248, 249, 222, 0.6) 80%, transparent);
-  width: 80%;
   padding: 10px 20px;
     line-height: 30px;
     margin-top: 20px;
     color: rgb(67, 125, 67);
-    font-family: 'Ysabeau SC';
+    font-family: 'Noto Sans', sans-serif;   
     font-weight: 400;
     border-radius: 20px;
-    
+  }
+  .small-text{
+    font-size: 0.9rem;
   }
   i.posMargin{
     padding-right: 10px;
   }
   .phone a, .email a{
     font-weight: 600;
-    color: rgb(60, 110, 60);
+    color: rgb(67, 125, 67);
   }
   
   p.phone a:hover, p.email a:hover{
@@ -133,7 +135,7 @@ body {
 .left {
   box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
     border-radius: 0 50% 50% 0;
-    height: 100%;
+    height: 500px;
     background-size: cover;
     background-image: url("./images/flower.jpg");
     flex-basis: 30%;
@@ -161,6 +163,20 @@ body {
     justify-content: center;
     padding: 0 20px;
   }
+  
+  .prices, .address, .phone, .email {
+    display: flex;
+    margin-top:10px;
+  }
+  
+  
+  .price-list p {
+    border-bottom: 1px solid #91b77854;
+  }
+
+  .price-list p:last-child {
+  border-bottom: none;
+}
   
   /* ---------------------------------------about me-------------------------------------------- */
   .aboutMe {
@@ -271,7 +287,7 @@ body {
   text-align: left;
   display: inline-block;
   border-radius: 5px;
-  width: 80vw;
+  width:  90vw;
 }
 ul {
   display: flex;
@@ -281,8 +297,7 @@ ul {
   padding-left: 0;
 }
 li {
-  flex-basis: 45%;
-  
+  flex-basis: 48%;
   list-style: none;
   border-radius: 5px;
   padding: 5px;
@@ -340,13 +355,13 @@ li {
   box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.3);
   background-color: #bfd885;
   padding: 10px 20px;
-  color: #2c6f47;
+  color: rgb(67, 125, 67);
   font-weight: 600;
   border-radius: 20px;
   margin: 5px 0;
 }
 .textContainer strong{
-  color: #367c52;
+  color: rgb(62 115 62);
   font-size: 15px;
 }
 .workWithMe div{
@@ -375,7 +390,7 @@ li {
   letter-spacing: 5px;
 }
 .footer p {
-  font-size: 0.8rem;
+  font-size: 1rem;
   margin: 20px;
 }
 .contact-info:hover{
@@ -453,22 +468,24 @@ li {
   }
   .quote{
     margin-top: -10px;
-    background: #91b778;
+    background: #6d8d58;
     padding: 10px;
-    font-size: 12px;
+    font-size: 13px;
   }
   .contactsIntro {
     text-align: left;
     margin-top: 20px;
-    width: 100%;
     padding: 10px 20px;
     box-sizing: border-box;
     background-color: rgba(248, 249, 222, 0.6);
   }
   .contactsIntro p {
     line-height: 20px;
-    font-size: 13px;
+    font-size: 14px;
     color: #1c8e5b;
+  }
+   .small-text{
+    font-size:13px;
   }
   /* about me */
     .aboutMe {
@@ -478,9 +495,9 @@ li {
     }
     .aboutMeText {
       background-color: transparent;
-      margin: 20px;
+      margin: 0;
       flex-basis: 100%;
-      padding: 0 10vw;
+      padding: 0 20px;
       z-index: 14;
       margin-top: -20px;
     }
@@ -505,6 +522,9 @@ li {
       order: -1;
     }
     /* how i can help */
+    .curtainText {
+      width: calc(100vw - 20px);
+    }
     ul{
       display: block;
     }
@@ -522,7 +542,7 @@ li {
     background-size: cover;
    }
    .textContainer{
-    padding:0 40px 20px;
+    padding:0 20px 20px 20px;
   }
   /* footer */
   .footer{
@@ -533,8 +553,10 @@ li {
   }
   .contacts {
     flex-wrap: wrap;
+    justify-content: start;
   }
   .footer p {
+    text-align: start;
     margin: 10px 20px;
   }
 }
@@ -556,10 +578,8 @@ li {
   }
   .right {
     flex-basis: 65%;
-    padding: 200px 0;
   }
   .contactsIntro{ 
-  width: 80%;
   padding: 10px 20px;
   box-sizing: border-box;
   background:linear-gradient(to right, rgba(248, 249, 222, 0.6) 80%, transparent);
